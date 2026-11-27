@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>كشاف مبتدئ | كشاف.مبتدئ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="title-group">
+        <h1>كشاف مبتدئ</h1>
+        <span class="emblem">كشاف.مبتدئ</span>
+      </div>
+      <p class="subtitle">دليل الدروس والاجتماعات اليومية</p>
+    </header>
+
+    <section class="composer">
+      <h2>إضافة سجل اجتماع أو درس</h2>
+
+      <div class="row-2">
+        <div class="field">
+          <label for="lessonTitle">موضوع اليوم / الدرس</label>
+          <input id="lessonTitle" type="text" placeholder="مثال: اجتماع اليوم — الإسعافات والربطات" />
+        </div>
+
+        <div class="field">
+          <label for="lessonCategory">النوع</label>
+          <select id="lessonCategory">
+            <option value="ثقافي">ثقافي</option>
+            <option value="صحي">صحي</option>
+            <option value="كشفي">كشفي</option>
+            <option value="حبال">حبال</option>
+            <option value="اتجاهات">اتجاهات</option>
+            <option value="عام">عام</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="sessionDuration">مدة الاجتماع</label>
+        <input id="sessionDuration" type="text" placeholder="مثال: 45 دقيقة (اجتماع قصير)" />
+      </div>
+
+      <div class="field">
+        <label for="lessonNotes">إيه اللي اتاخد النهارده وملاحظات القائد؟</label>
+        <textarea id="lessonNotes" placeholder="اكتب ملخص اللي شرحناه النهارده، وأهم النقاط للكل..."></textarea>
+      </div>
+
+      <button id="addEntryBtn" type="button">نشر في الدليل</button>
+    </section>
+
+    <section class="guide-section">
+      <div class="guide-head">
+        <h2>الدليل</h2>
+        <span id="entriesCount" class="count-badge">0 سجلات</span>
+      </div>
+      <div id="entriesList" class="entries-list"></div>
+    </section>
+
+    <footer class="footer">
+      <span>© Boka Studio</span>
+    </footer>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
